@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HOUT EANGCHHAY | Frontend Developer &amp; Designer</title>
+  <meta name="description" content="Portfolio of a frontend developer and designer.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="wrap nav">
+      <a class="logo" href="#home">&lt;/&gt; My profile H.E.C</a>
+      <ul class="nav-links">
+        <li><a href="#home" aria-current="page">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="nav-indicator" aria-hidden="true"></li>
+      </ul>
+      <a class="btn" href="#contact">Hire Me ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="wrap split">
+      <div class="hero-copy">
+        <p class="badge text-reveal">FRONTEND DEVELOPER &amp; DESIGNER</p>
+        <h1 class="text-reveal text-reveal-delay">Hi, I'm <span class="typewriter" data-text="HOUT EANGCHHAY" aria-label="HOUT EANGCHHAY"></span><br>I design and build for the web.</h1>
+        <p class="muted text-reveal text-reveal-delay-more">I design interfaces in Figma and Adobe tools, then build them with HTML, CSS and React.</p>
+        <p class="actions">
+          <a class="btn" href="#projects">View My Work ↗</a>
+          <a class="btn ghost" href="PDF/IMG_1520.PNG" download>Download CV ↓</a>
+        </p>
+      </div>
+      <div class="photo hero-photo">
+        <img src="photo/photo_2026-12-18_13-40-51.jpg" alt="Portrait of HOUT EANGCHHAY" loading="eager" decoding="async">
+      </div>
+    </section>
+
+    <section id="about" class="band">
+      <div class="wrap split">
+        <div>
+          <h2 class="scroll-reveal">I'm passionate about creating digital solutions</h2>
+          <p class="muted scroll-reveal">I help people bring ideas to life with clean and user-friendly design and code.</p>
+        </div>
+        <ul class="stats">
+          <li class="card"><strong>[Years]</strong>Years experience</li>
+          <li class="card"><strong>[Count]</strong>Projects completed</li>
+          <li class="card"><strong>[Count]</strong>Happy clients</li>
+          <li class="card"><strong>[Rate]</strong>Client satisfaction</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap">
+      <h2 class="center reveal">My Skills</h2>
+
+      <!-- CSS-only filter: keep these inputs before .skill-grid -->
+      <input type="radio" name="filter" id="all" checked>
+      <label for="all">All</label>
+      <input type="radio" name="filter" id="front">
+      <label for="front">Frontend</label>
+      <input type="radio" name="filter" id="design">
+      <label for="design">Designer</label>
+
+      <ul class="skill-grid">
+        <li class="card front"><b class="icon" style="--tint:#B4461F">H</b><div>HTML <em>95%</em><span class="bar" style="--level:95%"></span></div></li>
+        <li class="card front"><b class="icon" style="--tint:#1D5FBF">C</b><div>CSS <em>90%</em><span class="bar" style="--level:90%"></span></div></li>
+        <li class="card front"><b class="icon" style="--tint:#0E7490">R</b><div>React <em>85%</em><span class="bar" style="--level:85%"></span></div></li>
+        <li class="card design"><b class="icon" style="--tint:#7C3AED">F</b><div>Figma <em>90%</em><span class="bar" style="--level:90%"></span></div></li>
+        <li class="card design"><b class="icon" style="--tint:#1D4E89">Ps</b><div>Adobe Photoshop <em>85%</em><span class="bar" style="--level:85%"></span></div></li>
+        <li class="card design"><b class="icon" style="--tint:#9A4D00">Ai</b><div>Adobe Illustrator <em>80%</em><span class="bar" style="--level:80%"></span></div></li>
+      </ul>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2 class="center reveal">Some of My Recent Work</h2>
+      <div class="projects">
+        <article class="card">
+          <div class="shot one"><img src="ux ui/UI-_-UX-Design.webp" alt="E-Commerce Platform project preview"></div>
+          <h3>E-Commerce Platform</h3>
+          <p class="muted">Online store with a simple checkout.</p>
+          <a href="ux ui/UI-_-UX-Design.webp" target="_blank" rel="noopener">View Project →</a>
+        </article>
+        <article class="card">
+          <div class="shot two"><img src="ux ui/images.jpg" alt="Task Management App project preview"></div>
+          <h3>Task Management App</h3>
+          <p class="muted">Shared boards that keep teams on track.</p>
+          <a href="ux ui/images.jpg" target="_blank" rel="noopener">View Project →</a>
+        </article>
+        <article class="card">
+          <div class="shot three"><img src="ux ui/b7ca99b46d3d68033f3f6f2596852036.webp" alt="fima Dashboard project preview"></div>
+          <h3>Crypto Dashboard</h3>
+          <p class="muted">Price tracking with clear charts.</p>
+          <a href="ux ui/b7ca99b46d3d68033f3f6f2596852036.webp" target="_blank" rel="noopener">View Project →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="band">
+      <div class="wrap contact-layout center">
+        <h2 class="scroll-reveal">Have a project in mind?</h2>
+        <p class="muted scroll-reveal">Let's create something great together.</p>
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/xzdnnzrb" method="post">
+          <div class="contact-form-heading">
+            <span class="contact-form-kicker">LET'S TALK</span>
+            <h3>Send me a message</h3>
+            <p>Tell me about your project, idea, or opportunity.</p>
+          </div>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="Your email" required>
+          </label>
+          <label class="message-field">
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+          </label>
+          <button class="btn" type="submit">Send Message ↗</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <p><a class="btn" href="mailto:Eangchhay13@gmail.com">Email Me ↗</a></p>
+        <p class="actions middle">
+          <a href="https://github.com/">GitHub</a>
+          <a href="https://www.linkedin.com/">LinkedIn</a>
+          <a href="https://www.instagram.com/">Instagram</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap muted center">© 2026 H.E.C. All rights reserved.</footer>
+
+  <script type="module">
+    import { animate, inView } from "https://cdn.jsdelivr.net/npm/motion@12/+esm";
+    import { stagger } from "https://cdn.jsdelivr.net/npm/motion-dom@12.43.0/+esm";
+
+    const projects = document.querySelector(".projects");
+    const carouselReduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    if (projects && !carouselReduceMotion.matches) {
+      const originalCards = [...projects.children];
+      originalCards.forEach((card) => {
+        const clone = card.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        clone.querySelectorAll("a, button").forEach((control) => control.setAttribute("tabindex", "-1"));
+        projects.appendChild(clone);
+      });
+
+      let paused = false;
+      let previousTime = performance.now();
+      const pauseCarousel = () => { paused = true; };
+      const resumeCarousel = () => {
+        paused = projects.matches(":hover") || projects.contains(document.activeElement);
+        previousTime = performance.now();
+      };
+
+      projects.addEventListener("mouseenter", pauseCarousel);
+      projects.addEventListener("mouseleave", resumeCarousel);
+      projects.addEventListener("focusin", pauseCarousel);
+      projects.addEventListener("focusout", resumeCarousel);
+      projects.addEventListener("pointerdown", pauseCarousel);
+      projects.addEventListener("pointerup", resumeCarousel);
+
+      const gap = parseFloat(getComputedStyle(projects).gap) || 0;
+      const resetPoint = originalCards.reduce((sum, card) => sum + card.getBoundingClientRect().width, 0) + gap * originalCards.length;
+
+      const scrollProjects = (time) => {
+        const elapsed = Math.min(time - previousTime, 32);
+        previousTime = time;
+        if (!paused) {
+          projects.scrollLeft += elapsed * 0.018;
+          if (projects.scrollLeft >= resetPoint) projects.scrollLeft = 0;
+        }
+        requestAnimationFrame(scrollProjects);
+      };
+      requestAnimationFrame(scrollProjects);
+    }
+
+    const contactForm = document.querySelector("#contact-form");
+    contactForm?.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const status = contactForm.querySelector(".form-status");
+      const submitButton = contactForm.querySelector('button[type="submit"]');
+      submitButton.disabled = true;
+      submitButton.textContent = "Sending...";
+      status.textContent = "";
+      fetch(contactForm.action, {
+        method: "POST",
+        body: new FormData(contactForm),
+        headers: { Accept: "application/json" }
+      }).then(async (response) => {
+        if (!response.ok) throw new Error("Submission failed");
+        contactForm.reset();
+        status.textContent = "Message sent successfully.";
+        status.className = "form-status success";
+      }).catch(() => {
+        status.textContent = "Unable to send right now. Please try again.";
+        status.className = "form-status error";
+      }).finally(() => {
+        submitButton.disabled = false;
+        submitButton.textContent = "Send Message ↗";
+      });
+    });
+
+    const navMenu = document.querySelector(".nav-links");
+    const navIndicator = document.querySelector(".nav-indicator");
+    const navLinks = [...document.querySelectorAll(".nav-links > li:not(.nav-indicator) > a")];
+    let activeNavLink = navLinks.find((link) => link.matches('[aria-current="page"]')) || navLinks[0];
+
+    const moveNavIndicator = (link) => {
+      if (!link || !navIndicator || !navMenu) return;
+      const menuRect = navMenu.getBoundingClientRect();
+      const linkRect = link.getBoundingClientRect();
+      navIndicator.style.width = `${linkRect.width}px`;
+      navIndicator.style.transform = `translateX(${linkRect.left - menuRect.left}px)`;
+    };
+
+    const setActiveNavLink = (link) => {
+      if (!link) return;
+      activeNavLink = link;
+      navLinks.forEach((item) => item.removeAttribute("aria-current"));
+      link.setAttribute("aria-current", "page");
+      moveNavIndicator(link);
+    };
+
+    navLinks.forEach((link) => {
+      link.addEventListener("mouseenter", () => moveNavIndicator(link));
+      link.addEventListener("mouseleave", () => moveNavIndicator(activeNavLink));
+      link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.hash);
+        if (!target) return;
+        event.preventDefault();
+        setActiveNavLink(link);
+        target.scrollIntoView({
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+          block: "start"
+        });
+        history.replaceState(null, "", link.hash);
+      });
+    });
+
+    const updateActiveFromScroll = () => {
+      const threshold = (document.querySelector(".topbar")?.offsetHeight || 72) + 120;
+      let current = navLinks[0];
+      navLinks.forEach((link) => {
+        const section = document.querySelector(link.hash);
+        if (section && section.getBoundingClientRect().top <= threshold) current = link;
+      });
+      setActiveNavLink(current);
+    };
+
+    window.addEventListener("scroll", updateActiveFromScroll, { passive: true });
+    window.addEventListener("resize", () => moveNavIndicator(activeNavLink));
+    requestAnimationFrame(() => setActiveNavLink(activeNavLink));
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion) {
+      document.documentElement.classList.add("motion-disabled");
+      document.querySelectorAll(".typewriter").forEach((element) => {
+        element.textContent = element.dataset.text;
+      });
+    } else {
+      document.documentElement.classList.add("motion-ready");
+
+      animate(".hero-copy", { opacity: [0, 1], y: [24, 0] }, { duration: 0.7, ease: "easeOut" });
+      animate(".hero-photo", { opacity: [0, 1], scale: [0.92, 1], y: [20, 0] }, { duration: 0.8, delay: 0.12, ease: "easeOut" });
+
+      const typewriter = document.querySelector(".typewriter");
+      if (typewriter) {
+        const text = typewriter.dataset.text;
+        typewriter.textContent = "";
+        let index = 0;
+        const typeNextCharacter = () => {
+          if (index < text.length) {
+            typewriter.textContent += text[index];
+            index += 1;
+            window.setTimeout(typeNextCharacter, 90);
+          }
+        };
+        window.setTimeout(typeNextCharacter, 500);
+      }
+
+      inView(".reveal, .scroll-reveal", (element) => {
+        if (element.dataset.revealed) return;
+        element.dataset.revealed = "true";
+        animate(element, { opacity: [0, 1], y: [24, 0] }, { duration: 0.55, ease: "easeOut" });
+      }, { margin: "0px 0px -12% 0px" });
+
+      inView(".stats", (element) => {
+        if (element.dataset.revealed) return;
+        element.dataset.revealed = "true";
+        animate(element.querySelectorAll(".card"), { opacity: [0, 1], y: [28, 0] }, { duration: 0.55, delay: stagger(0.08), ease: "easeOut" });
+      }, { margin: "0px 0px -12% 0px" });
+
+      inView(".skill-grid", (element) => {
+        if (element.dataset.revealed) return;
+        element.dataset.revealed = "true";
+        animate(element.querySelectorAll(".card"), { opacity: [0, 1], y: [24, 0], scale: [0.96, 1] }, { duration: 0.5, delay: stagger(0.07), ease: "easeOut" });
+      }, { margin: "0px 0px -12% 0px" });
+
+      inView(".projects", (element) => {
+        if (element.dataset.revealed) return;
+        element.dataset.revealed = "true";
+        animate(element.querySelectorAll(".card"), { opacity: [0, 1], y: [30, 0] }, { duration: 0.6, delay: stagger(0.1), ease: "easeOut" });
+      }, { margin: "0px 0px -12% 0px" });
+
+      document.querySelectorAll(".btn").forEach((button) => {
+        button.addEventListener("pointerenter", () => animate(button, { y: -3, scale: 1.03 }, { duration: 0.18 }));
+        button.addEventListener("pointerleave", () => animate(button, { y: 0, scale: 1 }, { duration: 0.18 }));
+      });
+    }
+  </script>
+</body>
+</html>
